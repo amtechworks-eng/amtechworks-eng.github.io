@@ -22,8 +22,8 @@ jobs:
           persist-credentials: false
       - name: Verify and extract reviewed website
         run: |
-          echo '1c0de07fc9ec49c9be00a2f7a42e488720195a0b518df55c89c7f3fb586706e8  ATW_V12_RELEASE.zip' | sha256sum --check
-          unzip -q ATW_V12_RELEASE.zip -d site
+          echo '8860331606360d77443c9322b7a669ef9356d5838ef2359874d76e3a2d65cee0  ATW_V12_FINAL.zip' | sha256sum --check
+          unzip -q ATW_V12_FINAL.zip -d site
           test -s site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
