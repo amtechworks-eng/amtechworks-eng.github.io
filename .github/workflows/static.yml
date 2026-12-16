@@ -1,4 +1,4 @@
-name: Publish AM TechWorks V13
+name: Publish AM TechWorks V14
 on:
   push:
     branches: [main]
@@ -22,8 +22,8 @@ jobs:
           persist-credentials: false
       - name: Verify and extract reviewed website
         run: |
-          echo '20960de1cd50381c74f81442fc0cbacfab2b7f78e5df7276945b8ae97d9b50c6  ATW_V13_FINAL.zip' | sha256sum --check
-          unzip -q ATW_V13_FINAL.zip -d site
+          echo '8e2f22bae28309329d0ed2cfe80538c8835dca474bddd0d83402485ec8ff09bd  ATW_V14_FINAL.zip' | sha256sum --check
+          unzip -q ATW_V14_FINAL.zip -d site
           test -s site/index.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
